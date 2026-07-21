@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR6v0301/B/v1/markers/0
 seq: 0
 markers:
-  front:
+  body:
   - {type: page-break, offset: 0, content: '', id: KR6v0301_B_000-0001a, ed: B, 'n': 0001a, source_xml_id: B03.0002.0001a}
   - {type: line-break, offset: 0, content: '', id: KR6v0301_B_000-0001a01, ed: B, 'n': 0001a01}
   - {type: 序, offset: 0, content: 序傳, id: KR6v0301_B_000-mulu-1, level: '1'}
@@ -1427,6 +1427,5 @@ markers:
   - {type: line-break, offset: 5887, content: '', id: KR6v0301_B_000-0011a08, ed: B, 'n': 0011a08}
   - {type: line-break, offset: 5887, content: '', id: KR6v0301_B_000-0011a09, ed: B, 'n': 0011a09}
   - {type: 其他, offset: 5887, content: 懸示, id: KR6v0301_B_000-mulu-8, level: '1'}
-  body: []
   back: []
-hash: sha256:bb8f4f8c153df0b5cb5e93b4fa936d3b1a3f7a4ae63f1b21bff0f5bd557b7939
+hash: sha256:ad1ae857852ee241c17134e27d6b93b69a9ffbf67f98965a9a00421cc9890cc9
